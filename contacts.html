@@ -1,0 +1,242 @@
+<!-- contact.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TechStore · Contact Us</title>
+
+  <!-- reuse main site styles for visual consistency -->
+  <link rel="stylesheet" href="style.css">
+  <!-- contact-specific styles -->
+  <link rel="stylesheet" href="contacts.css">
+
+  <meta name="description" content="Contact TechStore — support, sales, partnerships. Fast response and premium support." />
+</head>
+<body>
+
+  <!-- NAVBAR (keeps exact structure so integration is seamless) -->
+  <nav class="navbar">
+    <h2 class="logo">TechStore</h2>
+
+    <ul class="nav-links">
+      <li><a href="store.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li class="active"><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="nav-icons">
+      <div class="cart" id="cartIcon">
+        🛒 <span class="cart-count" id="cartCount">0</span>
+      </div>
+      <div class="hamburger" id="hamburger">☰</div>
+    </div>
+  </nav>
+
+  <main class="contact-page">
+
+    <!-- HERO -->
+    <header class="contact-hero" data-aos="fade-up">
+      <div class="contact-hero-inner">
+        <div class="contact-hero-text">
+          <h1>Talk to Us — We’re Here to Help</h1>
+          <p>Fast, friendly support for sales, orders and technical questions. Choose your preferred channel and we’ll respond quickly.</p>
+          <a id="scrollToForm" class="cta-btn" href="#contactForm">Send a Message</a>
+        </div>
+        <div class="contact-hero-image">
+          <img src="images/contact-hero.webp" alt="Customer support illustration">
+        </div>
+      </div>
+    </header>
+
+    <!-- CONTACT GRID -->
+    <section class="contact-grid" data-aos="fade-up" data-aos-delay="120">
+
+      <!-- CONTACT FORM -->
+      <div class="contact-card form-card" id="contactForm" aria-labelledby="contactFormTitle">
+        <h2 id="contactFormTitle">Send us a message</h2>
+
+        <form id="contactUsForm" novalidate>
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" placeholder="you@domain.com" required />
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="">Choose a subject</option>
+              <option value="order">Order & Shipping</option>
+              <option value="product">Product Question</option>
+              <option value="return">Return / Refund</option>
+              <option value="technical">Technical Support</option>
+              <option value="partnership">Partnership / Press</option>
+            </select>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Tell us what's going on..." required></textarea>
+            <div class="field-error" aria-live="polite"></div>
+          </div>
+
+          <div class="form-row small">
+            <label>Preferred contact</label>
+            <div class="inline-radios" role="radiogroup" aria-label="Preferred contact">
+              <label><input type="radio" name="pref" value="email" checked /> Email</label>
+              <label><input type="radio" name="pref" value="phone" /> Phone</label>
+            </div>
+            <div class="field-help">We typically reply within 24 hours on business days.</div>
+          </div>
+
+          <div class="form-actions">
+            <button id="contactSubmit" type="submit" class="btn-primary">Send message</button>
+            <button id="contactReset" type="button" class="btn-ghost">Reset</button>
+          </div>
+
+          <div id="formStatus" role="status" aria-live="polite" class="form-status"></div>
+        </form>
+      </div>
+
+      <!-- SUPPORT DETAILS & FAQ -->
+      <aside class="contact-card support-card" aria-labelledby="supportTitle">
+        <h2 id="supportTitle">Other ways to reach us</h2>
+
+        <div class="support-list">
+          <div class="support-item">
+            <div class="icon">✉️</div>
+            <div>
+              <div class="label">Email</div>
+              <div class="value">support@techstore.com</div>
+            </div>
+          </div>
+
+          <div class="support-item">
+            <div class="icon">📞</div>
+            <div>
+              <div class="label">Phone</div>
+              <div class="value">+123 456 7890 (Mon–Fri, 9am–5pm)</div>
+            </div>
+          </div>
+
+          <div class="support-item">
+            <div class="icon">📍</div>
+            <div>
+              <div class="label">Address</div>
+              <div class="value">123 Tech Ave, Nairobi</div>
+            </div>
+          </div>
+
+          <div class="support-item">
+            <div class="icon">💬</div>
+            <div>
+              <div class="label">Live Chat</div>
+              <div class="value">Coming soon — use the form for fastest replies</div>
+            </div>
+          </div>
+        </div>
+
+        <hr />
+
+        <h3>Quick FAQ</h3>
+        <div class="faq">
+          <button class="faq-q" aria-expanded="false">How long does shipping take?</button>
+          <div class="faq-a" hidden>Our standard shipping is 2–5 business days for domestic orders.</div>
+
+          <button class="faq-q" aria-expanded="false">How do returns work?</button>
+          <div class="faq-a" hidden>Start a return within 14 days of delivery — we'll email instructions and a shipping label.</div>
+
+          <button class="faq-q" aria-expanded="false">Do you offer bulk discounts?</button>
+          <div class="faq-a" hidden>Yes — for orders over 10 units. Use the form and select "Partnership / Press" as subject.</div>
+        </div>
+
+        <hr />
+
+        <div class="map-placeholder" aria-hidden="false">
+          <img src="images/contact-map.png" alt="Map placeholder showing TechStore location">
+        </div>
+
+        <div class="social-cta">
+          <p>Follow for news & deals</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- BOTTOM CTA -->
+    <section class="contact-cta" data-aos="fade-up">
+      <div class="contact-cta-inner">
+        <h2>Need help choosing the right gear?</h2>
+        <p>Our tech consultants can suggest a full setup customized to your needs.</p>
+        <a href="products.html" class="cta-outline">Browse Products</a>
+        <a href="#contactForm" class="cta-btn">Request a Consulting Call</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SUCCESS MODAL -->
+  <div id="successModal" class="modal" aria-hidden="true">
+    <div class="modal-body">
+      <button class="modal-close" id="closeSuccess" aria-label="Close">&times;</button>
+      <div class="modal-content">
+        <h3>Message sent</h3>
+        <p>Thanks — your message has been received. We’ll get back to you shortly.</p>
+        <button id="modalOk" class="btn-primary">OK</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- footer (re-uses store footer style for consistency) -->
+  <footer class="footer" aria-label="Footer">
+    <div class="footer-grid">
+      <div class="footer-section">
+        <h3>TechStore</h3>
+        <p>Premium gadgets, ergonomic accessories, and world-class tech delivered to you.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul class="quick-links">
+          <li><a href="store.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>Email: support@techstore.com</p>
+        <p>Phone: +123 456 7890</p>
+      </div>
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <span>🐦</span>
+          <span>📘</span>
+          <span>📸</span>
+          <span>💼</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 TechStore. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="contacts.js"></script>
+</body>
+</html>

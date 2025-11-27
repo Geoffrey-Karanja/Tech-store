@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" href="Products.css">
+<title>TechStore · Products</title>
+
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+</head>
+<body>
+
+
+<div class="page-floating-shapes" aria-hidden="true">
+  <span class="particle p1"></span>
+  <span class="particle p2"></span>
+  <span class="particle p3"></span>
+</div>
+
+
+<header class="navbar" role="banner">
+  <div style="display:flex;align-items:center;gap:14px">
+    <div class="logo">TechStore</div>
+  </div>
+
+  <ul class="nav-links" role="navigation" aria-label="Main">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html" class="active">Products</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="carts.html">Cart</a></li>
+  </ul>
+
+  <div class="nav-icons">
+    <div class="cart-bubble" title="Cart">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 3h2l.4 2M7 13h10l3-8H6.4" stroke="#111" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      🛒  <div id="cartCount">0</div>
+    </div>
+    <div class="hamburger" id="hamburger" aria-hidden="true">☰</div>
+  </div>
+</header>
+
+
+<section class="page-header">
+  <h1 class="gradient-title">Explore Our Tech Collection</h1>
+  <p class="header-subtitle">Curated gadgets, accessories, and professional gear — made to upgrade your workspace.</p>
+</section>
+
+
+<section class="filter-bar" aria-label="Filters">
+  <input id="searchInput" type="search" placeholder="Search products, e.g. keyboard, monitor..." aria-label="Search products">
+  <div class="categories" role="list">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="keyboards">Keyboards</button>
+    <button class="filter-btn" data-category="audio">Audio</button>
+    <button class="filter-btn" data-category="monitors">Monitors</button>
+    <button class="filter-btn" data-category="accessories">Accessories</button>
+  </div>
+  <div style="margin-left:auto" class="sort-wrap">
+    <label for="sortSelect" style="font-size:13px;color:var(--muted);margin-right:8px">Sort</label>
+    <select id="sortSelect" aria-label="Sort products">
+      <option value="default">Featured</option>
+      <option value="low-high">Price: Low → High</option>
+      <option value="high-low">Price: High → Low</option>
+      <option value="popular">Most popular</option>
+    </select>
+  </div>
+</section>
+
+
+<main>
+  <section class="products" id="productGrid" aria-live="polite"></section>
+
+ 
+  <section class="products-end-cta" data-aos="fade-up">
+    <h2>Upgrade Your Entire Workspace Today</h2>
+    <p>From keyboards to monitors, find everything you need to create a tech setup that inspires productivity and style.</p>
+    <button   class="shop-all-btn" id="shopAllBtn"   onclick="window.location.href='carts.html'">Shop All Products</button>
+    <div class="cta-products" aria-hidden="true">
+      <img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?auto=format&fit=crop&w=300&q=60" alt="">
+      <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=300&q=60" alt="">
+      <img src="https://images.unsplash.com/photo-1581091215369-15373b1c4c92?auto=format&fit=crop&w=300&q=60" alt="">
+    </div>
+  </section>
+</main>
+
+
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal-content" role="document">
+    <div style="position:absolute;right:14px;top:10px;font-size:26px;cursor:pointer" class="close-modal" aria-label="Close modal">&times;</div>
+    <div class="modal-body">
+      <img id="modalImage" src="" alt="Product image" />
+      <div class="modal-info">
+        <h2 id="modalTitle">Product</h2>
+        <p id="modalDesc">Description</p>
+        <div class="modal-price" id="modalPrice">$0.00</div>
+        <div style="display:flex;gap:10px">
+          <button id="modalAddCart" style="padding:10px 14px;border-radius:10px;border:none;background:var(--accent);color:white;font-weight:700;cursor:pointer">Add to Cart</button>
+          <button id="modalClose" style="padding:10px 14px;border-radius:10px;border:1px solid #e6e9ef;background:white;cursor:pointer">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="Products.js"></script>
+<script>
+  if(window.AOS) AOS.init();
+</script>
+</body>
+</html>

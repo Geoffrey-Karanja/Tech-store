@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>TechStore · Cart</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+<link rel="stylesheet" href="carts.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div style="display:flex;gap:12px;align-items:center">
+    <div class="logo">TechStore</div>
+  </div>
+
+  <ul class="nav-links" role="navigation" aria-label="Main navigation">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="products.html">Products</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="carts.html" aria-current="page">Cart</a></li>
+  </ul>
+
+  <div class="cart-bubble" title="Cart">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 3h2l.4 2M7 13h10l3-8H6.4" stroke="#111" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    🛒  <div id="cartCount">0</div>
+  </div>
+</header>
+
+<main class="cart-wrapper" role="main">
+  <div class="cart-header">
+    <h1>Your Cart</h1>
+    <div id="cartSummaryMini" style="color:var(--muted)">Items: <span id="miniCount">0</span></div>
+  </div>
+
+  <section class="cart-items" id="cartItems" aria-live="polite">
+    
+  </section>
+
+  <div id="emptyState" class="empty" style="display:none">Your cart is empty — go find something wonderful in <a href="products.html">Products</a> ✨</div>
+
+  <div class="cart-summary" id="cartSummary" style="display:none">
+    <div class="total">Total: $<span id="totalPrice">0.00</span></div>
+    <div>
+      <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </div>
+</main>
+<script src="carts.js"></script>
+</body>
+</html>

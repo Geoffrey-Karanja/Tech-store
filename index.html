@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+<title>Real World Storefront</title>
+</head>
+<body>
+
+
+
+<nav class="navbar">
+    <h2 class="logo">TechStore</h2>
+    <ul class="nav-links">
+        <li class="active"><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="carts.html">Cart</a></li>
+    </ul>
+    <div class="nav-icons">
+        <div class="cart" id="cartIcon">
+            🛒 <span class="cart-count" id="cartCount">0</span>
+        </div>
+        <div class="hamburger" id="hamburger">☰</div>
+    </div>
+</nav>
+
+
+
+<section class="hero" data-aos="fade-up">
+    <div class="hero-image">
+        <img src="images/image1.webp" alt="Workspace setup" />
+    </div>
+    <div class="hero-text">
+        <div class="hero-card hover-card">
+            <h1>Upgrade Your Workspace</h1>
+            <p>Premium gadgets, ergonomic accessories, and world-class tech delivered to you.</p>
+            <button onclick="window.location.href='carts.html'">Shop Now</button>
+        </div>
+    </div>
+</section>
+
+
+<div class="product-filters">
+    <select id="categoryFilter">
+        <option value="All">All Categories</option>
+        <option value="Accessories">Accessories</option>
+        <option value="Audio">Audio</option>
+        <option value="Displays">Displays</option>
+    </select>
+    <input type="text" id="productSearch" placeholder="Search products..." />
+</div>
+
+
+
+<div class="products" id="productsContainer" data-aos="fade-up" data-aos-delay="200">
+   
+</div>
+
+
+
+<section class="featured" data-aos="fade-up" data-aos-delay="100">
+    <h2>Featured Deals</h2>
+    <div class="featured-grid">
+        <div class="featured-card hover-card">
+            <div class="featured-badge">🔥 Hot Deal</div>
+            <h3>Mechanical Keyboard</h3>
+            <p>Save 25% today on our premium RGB keyboard.</p>
+            <button>Shop Now</button>
+        </div>
+        <div class="featured-card hover-card">
+            <div class="featured-badge">✨ New Arrival</div>
+            <h3>Noise-Cancel Headphones</h3>
+            <p>Experience crystal-clear sound and comfort.</p>
+            <button>View New</button>
+        </div>
+        <div class="featured-card hover-card">
+            <div class="featured-badge">⭐ Limited</div>
+            <h3>4K Ultra-Wide Monitor</h3>
+            <p>Boost your productivity with stunning visuals.</p>
+            <button>Grab Now</button>
+        </div>
+    </div>
+</section>
+
+
+<section class="categories" data-aos="fade-up" data-aos-delay="300">
+    <h2>Shop by Category</h2>
+    <div class="category-grid">
+        <div class="category-card hover-card">
+            <div class="category-icon">🖥</div>
+            <div class="category-name">Monitors</div>
+        </div>
+        <div class="category-card hover-card">
+            <div class="category-icon">⌨</div>
+            <div class="category-name">Keyboards</div>
+        </div>
+        <div class="category-card hover-card">
+            <div class="category-icon">🎧</div>
+            <div class="category-name">Audio</div>
+        </div>
+        <div class="category-card hover-card">
+            <div class="category-icon">🖱</div>
+            <div class="category-name">Accessories</div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="why" data-aos="fade-up" data-aos-delay="400">
+    <h2>Why Shop With Us</h2>
+    <div class="why-grid">
+        <div class="why-card hover-card">
+            <div class="why-icon">🚚</div>
+            <h3>Fast Delivery</h3>
+            <p>We ship all orders within 48 hours so you can enjoy your tech quickly.</p>
+        </div>
+        <div class="why-card hover-card">
+            <div class="why-icon">💳</div>
+            <h3>Secure Payments</h3>
+            <p>100% protected checkout experience with multiple payment options.</p>
+        </div>
+        <div class="why-card hover-card">
+            <div class="why-icon">⭐</div>
+            <h3>Premium Quality</h3>
+            <p>We curate only the best tech gear to guarantee quality and reliability.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="newsletter" data-aos="fade-up" data-aos-delay="500">
+    <div class="newsletter-card hover-card">
+        <h2>Stay Updated</h2>
+        <p>Subscribe to our newsletter for the latest deals, tech tips, and new arrivals.</p>
+        <div class="newsletter-form">
+            <input type="email" placeholder="Enter your email" />
+            <button>Subscribe</button>
+        </div>
+    </div>
+</section>
+
+
+
+<footer class="footer" data-aos="fade-up" data-aos-delay="600">
+    <div class="footer-grid">
+        <div class="footer-section">
+            <h3>TechStore</h3>
+            <p>Premium gadgets, ergonomic accessories, and world-class tech delivered to you.</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li > <a href="index.html">Home</a></li>
+                <li> <a href="products.html">Products</a></li>
+                <li> <a href="about.html">About</a></li>
+                <li> <a href="contacts.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Contact</h3>
+            <p>Email: support@techstore.com</p>
+            <p>Phone: +123 456 7890</p>
+        </div>
+        <div class="footer-section">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <span>🐦</span>
+                <span>📘</span>
+                <span>📸</span>
+                <span>💼</span>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2025 TechStore. All rights reserved.</p>
+    </div>
+</footer>
+
+
+
+<div class="quick-view-modal" id="quickViewModal">
+    <div class="quick-view-content">
+        <span class="close-quick-view" id="closeQuickView">&times;</span>
+        <img id="quickViewImg" src="" alt="Product Image">
+        <h3 id="quickViewName"></h3>
+        <p id="quickViewDesc"></p>
+        <strong id="quickViewPrice"></strong>
+        <button id="quickViewAddCart">Add to Cart</button>
+    </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000,
+    once: true
+  });
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
